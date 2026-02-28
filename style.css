@@ -1,0 +1,70 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --bg-color: #1a1a1a;
+    --board-color: #2c3e50;
+    --snake-color: #2ecc71;
+    --food-color: #e74c3c;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: white;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.infos {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    justify-content: center;
+}
+
+.info {
+    padding: 10px 20px;
+    border: 2px solid white;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.board {
+    width: 500px;
+    height: 500px;
+    background-color: var(--board-color);
+    border: 5px solid #fff;
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(30px , 1fr));
+    grid-template-rows: repeat(auto-fit,minmax(30px, 1fr));
+}
+
+.snake {
+    background-color: var(--snake-color);
+    border: 1px solid #1d8348;
+}
+
+.food {
+    background-color: var(--food-color);
+    border-radius: 50%;
+}
+
+
+
+.block{
+    border: 1px solid white;
+}
+
